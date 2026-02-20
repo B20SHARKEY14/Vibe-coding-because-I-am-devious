@@ -1,0 +1,40 @@
+# Build directories
+*.sln
+*.vcxproj*
+*.user
+.vs/
+build/
+Debug/
+Release/
+x64/
+x86/
+
+# Generated files
+*.obj
+*.lib
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.res
+*.rc
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output
+out/
+bin/
+
+# CMake
+CMakeCache.txt
+cmake_install.cmake
+CMakeFiles/
+Makefile
