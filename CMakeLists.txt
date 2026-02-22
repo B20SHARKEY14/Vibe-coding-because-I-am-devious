@@ -20,18 +20,28 @@ if(MSVC)
     add_compile_options(/fp:precise)  # Precise floating-point
 endif()
 
-# Add source files
+# Add source files - ALL .cpp files for complete project build
 set(SOURCES
     src/main.cpp
+    src/pch.cpp
     src/App.cpp
-    src/App.h
     src/MainWindow.cpp
-    src/MainWindow.h
+    
+    # Pages (7 pages + manager)
     src/Pages/PageManager.cpp
     src/Pages/WelcomePage.cpp
     src/Pages/LoginPage.cpp
     src/Pages/ErrorPage.cpp
     src/Pages/SuccessPage.cpp
+    src/Pages/DashboardPage.cpp
+    src/Pages/TwoFactorPage.cpp
+    src/Pages/SettingsPage.cpp
+    
+    # Systems
+    src/Animation/AnimationHelper.cpp
+    src/Auth/UserManager.cpp
+    src/Database/DatabaseManager.cpp
+    src/Security/TOTPManager.cpp
 )
 
 # Create executable
